@@ -1,0 +1,7 @@
+[
+  {"name": "Quiz 2 review", "subject": "CSC171", "hours": 3, "days_left": 4, "grade_weight": 10, "units": 3},
+  {"name": "Lab report", "subject": "PHYS 102", "hours": 4, "days_left": 6, "grade_weight": 15, "units": 4},
+  {"name": "Reading assignment", "subject": "ENG 101", "hours": 2, "days_left": 5, "grade_weight": 5, "units": 3},
+  {"name": "Problem set 3", "subject": "MATH 101", "hours": 5, "days_left": 3, "grade_weight": 10, "units": 3},
+  {"name": "Project milestone", "subject": "CSC181", "hours": 6, "days_left": 7, "grade_weight": 20, "units": 3}
+]
