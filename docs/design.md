@@ -9,6 +9,6 @@
 | Fitness | sum of chosen task scores − 2 × hours over the cap |
 | Chromosome | 0/1 list, one bit per part (1 = do today) |
 | Work style | focused blocks, plan recalculated every day |
-| Language | Python; command-line core, simple Streamlit GUI added last (Part 12) |
+| Language | Python; command-line core (a Streamlit GUI was planned but is not included) |
 
 Out of scope: weekly planning, preferences, feedback.
