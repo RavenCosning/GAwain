@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248pt" height="253pt" viewBox="0 0 248 253">
+<rect width="248" height="253" fill="white"/>
+<defs><marker id="a" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L6 3 L0 6 Z" fill="#244b83"/></marker></defs>
+<rect x="4" y="3" width="211" height="46" rx="4" fill="#ffffff" stroke="#244b83" stroke-width="0.85"/>
+<path d="M8 3 H211 Q215 3 215 7 V17 H4 V7 Q4 3 8 3 Z" fill="#244b83"/>
+<text x="109.5" y="13.2" text-anchor="middle" font-family="Liberation Serif, serif" font-weight="bold" font-size="9.2" fill="white">Input</text>
+<text x="109.5" y="27.0" text-anchor="middle" font-family="Liberation Serif, serif" font-size="8.4" fill="#20344e">Academic task list and daily hour cap</text>
+<text x="109.5" y="36.6" text-anchor="middle" font-family="Liberation Serif, serif" font-size="8.4" fill="#20344e">Name, subject, remaining hours, days left,</text>
+<text x="109.5" y="46.2" text-anchor="middle" font-family="Liberation Serif, serif" font-size="8.4" fill="#20344e">grade weight and subject units</text>
+<path d="M109.5 49 V57" fill="none" stroke="#244b83" stroke-width="1.1"  marker-end="url(#a)"/>
+<rect x="4" y="58" width="211" height="28" rx="4" fill="#ffffff" stroke="#244b83" stroke-width="0.85"/>
+<path d="M8 58 H211 Q215 58 215 62 V72 H4 V62 Q4 58 8 58 Z" fill="#244b83"/>
+<text x="109.5" y="68.2" text-anchor="middle" font-family="Liberation Serif, serif" font-weight="bold" font-size="9.2" fill="white">Task preprocessing</text>
+<text x="109.5" y="82.0" text-anchor="middle" font-family="Liberation Serif, serif" font-size="8.4" fill="#20344e">Split tasks and compute priority scores</text>
+<path d="M109.5 86 V94" fill="none" stroke="#244b83" stroke-width="1.1"  marker-end="url(#a)"/>
+<rect x="4" y="95" width="211" height="56" rx="4" fill="#ffffff" stroke="#244b83" stroke-width="0.85"/>
+<path d="M8 95 H211 Q215 95 215 99 V109 H4 V99 Q4 95 8 95 Z" fill="#244b83"/>
+<text x="109.5" y="105.2" text-anchor="middle" font-family="Liberation Serif, serif" font-weight="bold" font-size="9.2" fill="white">Genetic algorithm</text>
+<text x="109.5" y="119.0" text-anchor="middle" font-family="Liberation Serif, serif" font-size="8.4" fill="#20344e">Initialize binary plans</text>
+<text x="109.5" y="128.6" text-anchor="middle" font-family="Liberation Serif, serif" font-size="8.4" fill="#20344e">Evaluate fitness and preserve elites</text>
+<text x="109.5" y="138.2" text-anchor="middle" font-family="Liberation Serif, serif" font-size="8.4" fill="#20344e">Select parents; apply crossover and mutation</text>
+<text x="109.5" y="147.8" text-anchor="middle" font-family="Liberation Serif, serif" font-size="8.4" fill="#20344e">Repeat for configured generations</text>
+<path d="M109.5 151 V159" fill="none" stroke="#244b83" stroke-width="1.1"  marker-end="url(#a)"/>
+<rect x="4" y="160" width="211" height="38" rx="4" fill="#ffffff" stroke="#244b83" stroke-width="0.85"/>
+<path d="M8 160 H211 Q215 160 215 164 V174 H4 V164 Q4 160 8 160 Z" fill="#244b83"/>
+<text x="109.5" y="170.2" text-anchor="middle" font-family="Liberation Serif, serif" font-weight="bold" font-size="9.2" fill="white">Daily study plan</text>
+<text x="109.5" y="184.0" text-anchor="middle" font-family="Liberation Serif, serif" font-size="8.4" fill="#20344e">Selected tasks, allocated hours</text>
+<text x="109.5" y="193.6" text-anchor="middle" font-family="Liberation Serif, serif" font-size="8.4" fill="#20344e">and fitness</text>
+<path d="M109.5 198 V206" fill="none" stroke="#244b83" stroke-width="1.1" stroke-dasharray="3 2" marker-end="url(#a)"/>
+<rect x="4" y="207" width="211" height="42" rx="4" fill="#f2f6fb" stroke="#244b83" stroke-width="0.85" stroke-dasharray="3 2"/>
+<text x="109.5" y="217.2" text-anchor="middle" font-family="Liberation Serif, serif" font-weight="bold" font-size="9.2" fill="#244b83">Daily simulation only</text>
+<text x="109.5" y="231.0" text-anchor="middle" font-family="Liberation Serif, serif" font-size="8.4" fill="#20344e">Update workload and deadlines; remove</text>
+<text x="109.5" y="240.6" text-anchor="middle" font-family="Liberation Serif, serif" font-size="8.4" fill="#20344e">completed and expired tasks</text>
+<path d="M215 228 H242 V26 H216" fill="none" stroke="#244b83" stroke-width="1.05" stroke-dasharray="3 2" marker-end="url(#a)"/>
+<rect x="222" y="77" width="15" height="105" fill="white"/>
+<text transform="translate(232 129) rotate(-90)" text-anchor="middle" font-family="Liberation Serif, serif" font-size="8.4" fill="#20344e">Next simulated day</text>
+</svg>
